@@ -1,0 +1,8 @@
+django
+djangorestframework
+fastapi
+uvicorn
+celery
+psycopg2-binary
+requests
+elasticsearch
