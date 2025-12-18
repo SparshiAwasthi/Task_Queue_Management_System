@@ -4,7 +4,7 @@ import requests
 
 app = FastAPI()
 DJANGO_API = "http://backend:8000"
-
+#DJANGO_API = "http://backend:8000"
 class TaskCreate(BaseModel):
     username: str
     name: str

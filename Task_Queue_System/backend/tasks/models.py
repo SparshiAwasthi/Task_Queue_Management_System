@@ -7,6 +7,7 @@ class Task(models.Model):
         ("IN_PROGRESS", "In Progress"),
         ("COMPLETED", "Completed"),
         ("FAILED", "Failed"),
+        ("PARTIALLY COMPLETED", "Partially Completed"),
     ]
 
     user = models.ForeignKey(User, on_delete=models.CASCADE, related_name="tasks")
